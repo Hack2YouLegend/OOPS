@@ -1,0 +1,56 @@
+#THIS IS PARENT CLASS 
+
+class person:
+  def __init__(self,name,age,date_of_birth):
+    self.name = name
+    self.age = age
+    self.date_of_birth = date_of_birth
+  def display(self):
+    print("MY NAME IS : ",self.name)
+    print("MY AGE IS : ",self.age)
+    print("MY DATE OF BIRTH IS : ",self.date_of_birth)
+
+# THIS IS CHILD CLASS NAME PF
+
+class pf(person):
+  def __init__(self,pf_number,pf_amount,company_name,name,age,date_of_birth):
+    super().__init__(name,age,date_of_birth)
+    self.pf_number = pf_number
+    self.pf_amount = pf_amount
+    self.company_name = company_name
+  def show(self):
+    super().display()
+    print("MY PF NUMBER IS : ",self.pf_number)
+    print("MY PF AMOUNT IS : ",self.pf_amount)
+    print("MY COMPANY NAME IS : ",self.company_name)
+
+# this is second child class
+class esi(person):
+  def __init__(self,esi_number,esi_amount,hospital_name,name,age,date_of_birth):
+    super().__init__(name,age,date_of_birth)  
+    self.esi_number = esi_number
+    self.esi_amount = esi_amount
+    self.hospital_name = hospital_name
+  def see(self):
+    super().display()
+    
+    print("MY ESI NUMBER IS : ",self.esi_number)
+    print("MY ESI AMOUNT IS : ",self.esi_amount)
+    print("MY HOSPITAL NAME IS : ",self.hospital_name)
+
+st1 = pf("PF101", 1800, "ABC TECHNOLOGIES","RAHUL", 25, "15-08-2001")
+st1.show()
+st2 = pf("PF102", 2000, "XYZ SOLUTION","AMIT", 28, "10-05-1998")
+st2.show()
+st5 = pf("PF103", 1900, "TECH SOLUTION","ROHIT", 26, "12-07-2000")
+st5.show()
+st3 = esi("ESI101", 500, "CITY HOSPITAL",
+          "PRIYA", 24, "20-12-2002")
+st3.see()
+st4 = esi("ESI102", 600, "METRO HOSPITAL",
+          "MOHIT", 27, "05-03-1999")
+st4.see()
+
+
+
+
